@@ -39,3 +39,7 @@ python test.py
 ![整车供电与信号](F103_01.png)
 
 ![面包板孔位](F103_02.png)
+
+## License
+
+[MIT License](LICENSE)
